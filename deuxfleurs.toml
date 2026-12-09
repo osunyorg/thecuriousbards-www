@@ -136,7 +136,7 @@ to = "/fr/agenda/2019/03/"
 
 [[redirects]]
 from = "/actualites/2026-11-06-sortie-cd-rebellion/index.html"
-to = "/fr/actualites/2026-11-17-sortie-cd-rebellion/"
+to = "/fr/actualites/2026-12-09-sortie-cd-rebellion/"
 
 [[redirects]]
 from = "/lensemble/programmes/indiscretion/index.html"
@@ -1072,7 +1072,7 @@ to = "/fr/agenda/2027/11/"
 
 [[redirects]]
 from = "/actualites/2026-11-17-sortie-cd-rebellion/index.html"
-to = "/fr/actualites/2026-11-17-sortie-cd-rebellion/"
+to = "/fr/actualites/2026-12-09-sortie-cd-rebellion/"
 
 [[redirects]]
 from = "/agenda/2025/festival-les-supercheries/index.html"
@@ -1105,6 +1105,10 @@ to = "/fr/agenda/2024/11/"
 [[redirects]]
 from = "/agenda/2027/festival-international-harpe-en-avesnois/index.html"
 to = "/en/agenda/2027/festival-international-harpe-en-avesnois/"
+
+[[redirects]]
+from = "/fr/actualites/2026-11-17-sortie-cd-rebellion/index.html"
+to = "/fr/actualites/2026-12-09-sortie-cd-rebellion/"
 
 [[redirects]]
 from = "/agenda/2026/02/index.html"
